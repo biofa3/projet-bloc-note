@@ -1,0 +1,42 @@
+*{
+    font-family: Monserrat, Lato, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box
+
+}
+
+
+body{
+    background-color: darkcyan;
+    display: flex;
+    align-items: center;
+    
+    justify-content: center;
+    min-height: 100vh;
+}
+
+section{
+    
+    height: 100px;
+    background-color: white;
+    border: solid black 5px;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+#monbouton1{
+    color: white;
+    background-color: black;
+    border-radius: 5px;
+    text-align: center;
+   display:inline-block;
+}
+
+#inputfield{
+    border-radius: 5px;
+    align-content: center;
+    text-align: center;
+   margin-top: 20px;
+  
+}
